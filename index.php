@@ -11,5 +11,6 @@
     <?php 
         echo "<p>Este parágrafo está sendo gerado por código PHP.</p>";
     ?>
+    <p>Novo parágrafo em HTML</p>
 </body>
 </html>
